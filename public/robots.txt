@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jonatan-portfolio.onrender.com/sitemap-index.xml
