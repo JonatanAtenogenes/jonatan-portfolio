@@ -5,6 +5,7 @@ export interface Project {
     | 'homeserver'
     | 'subnetting'
     | 'technical-journal'
+    | 'job-tracker'
     | 'ops-terminal'
     | 'soundpulse'
     | 'financial-help'
@@ -45,6 +46,13 @@ export const projects: Project[] = [
     github: 'https://github.com/JonatanAtenogenes/technical-journal',
     demo: 'https://technical-journal.onrender.com/',
     journal: 'https://technical-journal.onrender.com/series/technical-journal',
+  },
+  {
+    key: 'job-tracker',
+    featured: true,
+    category: 'personal',
+    icons: ['flutter', 'dart', 'firebase'],
+    journal: 'https://technical-journal.onrender.com/projects/job-tracker',
   },
   {
     key: 'subnetting',

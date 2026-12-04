@@ -68,6 +68,10 @@ export const ui = {
     'projects.technical-journal.desc':
       'A documentation platform built with Next.js and MDX for publishing technical case studies. It features automatic table of contents generation, reading progress, responsive layouts, and multilingual support for documenting software engineering, infrastructure, and data projects.',
 
+    'projects.job-tracker.title': 'Job Tracker',
+    'projects.job-tracker.desc':
+      'An Android app built with Flutter and Firebase (Google Auth, Firestore, Storage) to track job applications, the CV sent to each one and their key dates, using a feature-based architecture with BLoC. Tested with unit and widget tests, security-rules tests on the Firebase Emulator and E2E tests on an Android emulator; GitHub Actions CI runs static analysis, formatting, tests with coverage and rules tests.',
+
     'projects.ops-terminal.title': 'Ops Terminal',
     'projects.ops-terminal.desc':
       'A personal project tracker with a retro CRT-terminal look — tasks with status, priority and due date, plus daily work streaks per project. Built with SvelteKit, TypeScript and Supabase, tested with Vitest.',
@@ -178,6 +182,10 @@ export const ui = {
     'projects.technical-journal.title': 'Technical Journal',
     'projects.technical-journal.desc':
       'Plataforma de documentación desarrollada con Next.js y MDX para publicar casos de estudio técnicos. Incluye generación automática de tabla de contenidos, progreso de lectura, diseño responsivo y soporte multilenguaje para documentar proyectos de software, infraestructura y análisis de datos.',
+
+    'projects.job-tracker.title': 'Job Tracker',
+    'projects.job-tracker.desc':
+      'App Android en Flutter con Firebase (Auth con Google, Firestore y Storage) para registrar postulaciones, el CV enviado a cada una y sus fechas clave, con arquitectura por features y BLoC. Probada con pruebas unitarias y de widgets, pruebas de reglas de seguridad en Firebase Emulator y pruebas E2E en emulador Android; el CI en GitHub Actions corre análisis estático, formato, pruebas con cobertura y pruebas de reglas.',
 
     'projects.ops-terminal.title': 'Ops Terminal',
     'projects.ops-terminal.desc':
