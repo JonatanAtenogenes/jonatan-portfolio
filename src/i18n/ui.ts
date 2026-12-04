@@ -50,7 +50,7 @@ export const ui = {
 
     'projects.daimler.title': 'HR Systems Modernization',
     'projects.daimler.desc':
-      "Reengineered three HR modules — overtime, area changes, and 360° evaluations — migrating from ASP Classic to React and .NET on Daimler Truck México's internal platform. Includes REST APIs, SQL Server, and Power BI dashboards.",
+      "Migrated three HR modules — overtime, area-change requests, and performance evaluations (Impact Compass Navigator) — from ASP Classic to React and .NET 8 on Daimler Truck México's internal platform. Includes C# Web APIs, Entity Framework, SQL Server, and Power BI dashboards.",
 
     'projects.hackathon.title': 'Microentrepreneurs App',
     'projects.hackathon.desc':
@@ -104,7 +104,7 @@ export const ui = {
 
     'experience.education.title': 'Computer Systems Engineering — ITT Toluca',
     'experience.education.detail':
-      'Graduated 2026. Foundation in full stack development (React, .NET, C#), networking (CCNAv7), and Linux administration.',
+      'Graduated 2026; degree conferral in progress. Foundation in full stack development (React, .NET, C#), networking (CCNAv7), and Linux administration.',
 
     'contact.label': 'Contact',
     'contact.intro':
@@ -161,7 +161,7 @@ export const ui = {
 
     'projects.daimler.title': 'Modernización de sistemas HR',
     'projects.daimler.desc':
-      'Reingeniería de tres módulos de RRHH — horas extra, cambios de área y evaluaciones 360° — migrando de ASP Classic a React y .NET sobre la plataforma interna de Daimler Truck México. Incluye APIs REST, SQL Server y dashboards en Power BI.',
+      'Migración de tres módulos de RR. HH. — horas extra, solicitudes de cambio de área y evaluaciones de desempeño (Impact Compass Navigator) — de ASP Classic a React y .NET 8 sobre la plataforma interna de Daimler Truck México. Incluye Web APIs en C#, Entity Framework, SQL Server y dashboards en Power BI.',
 
     'projects.hackathon.title': 'App para microempresarios',
     'projects.hackathon.desc':
@@ -217,7 +217,7 @@ export const ui = {
     'experience.education.title':
       'Ingeniería en Sistemas Computacionales — ITT Toluca',
     'experience.education.detail':
-      'Egresado en 2026. Formación en desarrollo full stack (React, .NET, C#), fundamentos de redes (CCNAv7) y administración Linux.',
+      'Egresado en 2026, titulación en proceso. Formación en desarrollo full stack (React, .NET, C#), fundamentos de redes (CCNAv7) y administración Linux.',
 
     'contact.label': 'Contacto',
     'contact.intro':
