@@ -17,12 +17,13 @@ export const ui = {
     'hero.cv.other': 'Also available in Español',
     'about.label': 'About',
     'about.bio.pre':
-      'Computer Systems Engineering graduate from Instituto Tecnológico de Toluca (2026). I spent a year as a ',
-    'about.bio.italic1': 'DevOps resident',
+      'Computer Systems Engineering graduate from Instituto Tecnológico de Toluca (2026). I spent a year as an ',
+    'about.bio.italic1': 'intern',
     'about.bio.mid':
-      " on Daimler Truck México's HR Technology team, modernizing legacy systems into React and .NET — and building the ",
+      " in Daimler Truck México's Digitalization area, on a project for Our People Team (HR), building React and .NET 8 applications — and the ",
     'about.bio.italic2': 'dashboards',
-    'about.bio.post': ' that make sense of what those systems produce.',
+    'about.bio.post':
+      ' that make sense of what those systems produce. Today I implement credit-application flows on a low-code platform for financial-sector clients.',
     'about.quote':
       'I enjoy the full stretch between capturing a data point and turning it into something someone can act on.',
     'about.details.location': 'Location',
@@ -128,11 +129,12 @@ export const ui = {
     'about.label': 'Sobre mí',
     'about.bio.pre':
       'Egresado de Ingeniería en Sistemas Computacionales del Instituto Tecnológico de Toluca (2026). Pasé un año como ',
-    'about.bio.italic1': 'residente DevOps',
+    'about.bio.italic1': 'practicante',
     'about.bio.mid':
-      ' en el equipo de HR Technology de Daimler Truck México, modernizando sistemas heredados hacia React y .NET — y construyendo los ',
+      ' en el área de Digitalización de Daimler Truck México, en un proyecto para Our People Team (RR. HH.), construyendo aplicaciones en React y .NET 8 — y los ',
     'about.bio.italic2': 'dashboards',
-    'about.bio.post': ' que le dan sentido a lo que esos sistemas producen.',
+    'about.bio.post':
+      ' que le dan sentido a lo que esos sistemas producen. Hoy implemento flujos de solicitud de crédito en una plataforma low-code para clientes del sector financiero.',
     'about.quote':
       'Disfruto el tramo completo entre capturar un dato y convertirlo en algo que alguien pueda usar para decidir.',
     'about.details.location': 'Ubicación',
