@@ -87,10 +87,15 @@ export const ui = {
     'experience.period.2025-2026': '2025 — 2026',
     'experience.period.2025': '2025',
     'experience.period.2020-2026': '2020 — 2026',
+    'experience.period.2026-present': '2026 — Present',
 
-    'experience.daimler.title': 'DevOps Resident — Daimler Truck México',
+    'experience.kosmos.title': 'Technical Account Manager — Kosmos',
+    'experience.kosmos.detail':
+      'Implementing credit-application flows on a node-based low-code platform for financial-sector clients: business logic in JavaScript, new statuses, roles and role-based permissions, and documentation of complex flows so the team can reproduce them.',
+
+    'experience.daimler.title': 'Intern Project — Daimler Truck México',
     'experience.daimler.detail':
-      'OPT / HR Technology team. Reengineered three HR modules from ASP Classic to React and .NET 8, with SQL Server and Power BI dashboards.',
+      'One-year professional internship in the Digitalization area, on a project for Our People Team (OPT, HR). Migrated three HR modules from ASP Classic to React and .NET 8 (C# Web APIs, Entity Framework, SQL Server) and built Power BI dashboards.',
 
     'experience.hackathon.title': '1st Place — Genius Arena Hackathon',
     'experience.hackathon.detail':
@@ -192,10 +197,16 @@ export const ui = {
     'experience.period.2025-2026': '2025 — 2026',
     'experience.period.2025': '2025',
     'experience.period.2020-2026': '2020 — 2026',
+    'experience.period.2026-present': '2026 — Actual',
 
-    'experience.daimler.title': 'Residente DevOps — Daimler Truck México',
+    'experience.kosmos.title': 'Technical Account Manager — Kosmos',
+    'experience.kosmos.detail':
+      'Implementación de flujos de solicitud de crédito en una plataforma low-code basada en nodos para clientes del sector financiero: lógica de negocio en JavaScript, nuevos estatus, roles y permisos por rol, y documentación de flujos complejos para que el equipo pueda replicarlos.',
+
+    'experience.daimler.title':
+      'Intern Project (Residencia profesional) — Daimler Truck México',
     'experience.daimler.detail':
-      'Equipo OPT / HR Technology. Reingeniería de tres módulos de RRHH de ASP Classic a React y .NET 8, con SQL Server y dashboards en Power BI.',
+      'Residencia profesional de un año en el área de Digitalización, en un proyecto para Our People Team (OPT, RR. HH.). Migración de tres módulos de RR. HH. de ASP Classic a React y .NET 8 (Web APIs en C#, Entity Framework, SQL Server) y dashboards en Power BI.',
 
     'experience.hackathon.title': '1er lugar — Genius Arena Hackathon',
     'experience.hackathon.detail':
