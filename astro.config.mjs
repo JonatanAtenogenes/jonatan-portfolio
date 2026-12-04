@@ -5,15 +5,16 @@ import tailwindcss from '@tailwindcss/vite';
 
 // https://astro.build/config
 export default defineConfig({
-  output: "static",
+  site: 'https://jonatan-portfolio.onrender.com',
+  output: 'static',
   i18n: {
-    defaultLocale: "en",
-    locales: ["en", "es"],
+    defaultLocale: 'en',
+    locales: ['en', 'es'],
     routing: {
-      prefixDefaultLocale: false
-    }
+      prefixDefaultLocale: false,
+    },
   },
   vite: {
-    plugins: [tailwindcss()]
-  }
+    plugins: [tailwindcss()],
+  },
 });

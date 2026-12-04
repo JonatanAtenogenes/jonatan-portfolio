@@ -1,30 +1,50 @@
 ---
 import '@styles/global.css';
 import LanguageToggle from '@components/LanguageToggle.astro';
-import { getLanguageFromUrl } from '@i18n/utils';
+import { getLanguageFromUrl, useTranslation } from '@i18n/utils';
 
 const lang = getLanguageFromUrl(Astro.url);
+const t = useTranslation(lang);
+
+const title = t('meta.title');
+const description = t('meta.description');
 
 const enPath = Astro.url.pathname.replace(/^\/es(\/|$)/, '/');
 const esPath = enPath === '/' ? '/es/' : `/es${enPath}`;
+
+// Absolute URLs built from `site` in astro.config.mjs
+const base = Astro.site ?? Astro.url;
+const canonicalUrl = new URL(Astro.url.pathname, base);
+const enUrl = new URL(enPath, base);
+const esUrl = new URL(esPath, base);
+
+const ogLocale = lang === 'es' ? 'es_MX' : 'en_US';
+const ogLocaleAlternate = lang === 'es' ? 'en_US' : 'es_MX';
 ---
 
 <!doctype html>
 <html lang={lang}>
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+
+    <link rel="alternate" hreflang="en" href={enUrl} />
+    <link rel="alternate" hreflang="es" href={esUrl} />
+    <link rel="alternate" hreflang="x-default" href={enUrl} />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Jonatan Eslava" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:locale" content={ogLocale} />
+    <meta property="og:locale:alternate" content={ogLocaleAlternate} />
+    <meta name="twitter:card" content="summary" />
+
     <link rel="icon" href="/icon.webp" />
-    <link
-      rel="alternate"
-      hreflang="en"
-      href={new URL(enPath, Astro.site ?? Astro.url)}
-    />
-    <link
-      rel="alternate"
-      hreflang="es"
-      href={new URL(esPath, Astro.site ?? Astro.url)}
-    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -32,12 +52,9 @@ const esPath = enPath === '/' ? '/es/' : `/es${enPath}`;
       rel="stylesheet"
     />
     <meta name="generator" content={Astro.generator} />
-    <title>Jonatan Eslava</title>
   </head>
   <body>
-    <div
-      class="fixed top-4 right-4 sm:top-6 sm:right-8 z-50 bg-bg/80 backdrop-blur px-3 py-2 border border-line"
-    >
+    <div class="fixed top-4 right-4 sm:top-6 sm:right-8 z-50 bg-bg/80 backdrop-blur px-3 py-2 border border-line">
       <LanguageToggle />
     </div>
     <slot />

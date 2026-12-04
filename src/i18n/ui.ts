@@ -8,6 +8,9 @@ export const defaultLang = 'en';
 export const ui = {
   en: {
     'lang.label': 'Language',
+    'meta.title': 'Jonatan Eslava — Software Developer · .NET / React / SQL',
+    'meta.description':
+      'Software developer in Toluca, Mexico. C#/.NET 8 Web APIs, React with TypeScript, SQL Server and Power BI. Projects, experience and CV in English and Spanish.',
     'hero.availability': 'Open to work — CDMX / remote / relocation',
     'hero.name': 'Jonatan Eslava',
     'hero.tagline.pre': 'From REST APIs to',
@@ -122,6 +125,10 @@ export const ui = {
   },
   es: {
     'lang.label': 'Idioma',
+    'meta.title':
+      'Jonatan Eslava — Desarrollador de Software · .NET / React / SQL',
+    'meta.description':
+      'Desarrollador de software en Toluca, México. Web APIs en C#/.NET 8, React con TypeScript, SQL Server y Power BI. Proyectos, experiencia y CV en español e inglés.',
     'hero.availability':
       'Disponible para trabajar — CDMX / remoto / reubicación',
     'hero.name': 'Jonatan Eslava',
