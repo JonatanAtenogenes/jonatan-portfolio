@@ -23,7 +23,6 @@ export const stackCategories = [
       { name: '.NET / C#', icon: 'dotnet' },
       { name: 'Python / FastAPI', icon: 'fastapi' },
       { name: 'Node.js / Express', icon: 'nodedotjs' },
-      { name: 'Java', icon: null },
       { name: 'REST APIs', icon: null },
     ],
   },

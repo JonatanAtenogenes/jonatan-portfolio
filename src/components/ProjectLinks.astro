@@ -1,4 +1,6 @@
 ---
+import { getLanguageFromUrl } from '@i18n/utils';
+
 interface Props {
   demo?: string;
   github?: string;
@@ -17,41 +19,49 @@ const ghostClass =
   variant === 'featured'
     ? 'text-panel-ink/50 hover:text-panel-ink'
     : 'text-ink/50 hover:text-ink';
+
+const lang = getLanguageFromUrl(Astro.url);
+
+function localizeJournal(url: string) {
+  const localized = new URL(url);
+  localized.pathname = `/${lang}${localized.pathname}`;
+  return localized.toString();
+}
+
+const journalHref = journal ? localizeJournal(journal) : undefined;
 ---
 
-{
-  (demo || github || journal) && (
-    <div class="flex gap-4 font-sans text-xs uppercase tracking-wide">
-      {journal && (
-        <a
-          href={journal}
-          target="_blank"
-          rel="noopener noreferrer"
-          class={`${accentClass} transition-colors`}
-        >
-          Journal →
-        </a>
-      )}
-      {demo && (
-        <a
-          href={demo}
-          target="_blank"
-          rel="noopener noreferrer"
-          class={`${accentClass} transition-colors`}
-        >
-          Demo →
-        </a>
-      )}
-      {github && (
-        <a
-          href={github}
-          target="_blank"
-          rel="noopener noreferrer"
-          class={`${ghostClass} transition-colors`}
-        >
-          GitHub →
-        </a>
-      )}
-    </div>
-  )
-}
+{(demo || github || journal) && (
+  <div class="flex gap-4 font-sans text-xs uppercase tracking-wide">
+    {journal && (
+      <a
+        href={journalHref}
+        target="_blank"
+        rel="noopener noreferrer"
+        class={`${accentClass} transition-colors`}
+      >
+        Journal →
+      </a>
+    )}
+    {demo && (
+      <a
+        href={demo}
+        target="_blank"
+        rel="noopener noreferrer"
+        class={`${accentClass} transition-colors`}
+      >
+        Demo →
+      </a>
+    )}
+    {github && (
+      <a
+        href={github}
+        target="_blank"
+        rel="noopener noreferrer"
+        class={`${ghostClass} transition-colors`}
+      >
+        GitHub →
+      </a>
+    )}
+  </div>
+)}
