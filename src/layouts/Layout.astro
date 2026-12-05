@@ -18,6 +18,8 @@ const canonicalUrl = new URL(Astro.url.pathname, base);
 const enUrl = new URL(enPath, base);
 const esUrl = new URL(esPath, base);
 
+const ogImageUrl = new URL(`/og-${lang}.png`, base);
+
 const ogLocale = lang === 'es' ? 'es_MX' : 'en_US';
 const ogLocaleAlternate = lang === 'es' ? 'en_US' : 'es_MX';
 ---
@@ -42,9 +44,14 @@ const ogLocaleAlternate = lang === 'es' ? 'en_US' : 'es_MX';
     <meta property="og:url" content={canonicalUrl} />
     <meta property="og:locale" content={ogLocale} />
     <meta property="og:locale:alternate" content={ogLocaleAlternate} />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={title} />
+    <meta name="twitter:card" content="summary_large_image" />
 
-    <link rel="icon" href="/icon.webp" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
