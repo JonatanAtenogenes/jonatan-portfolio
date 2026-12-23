@@ -11,7 +11,7 @@ export const ui = {
     'meta.title': 'Jonatan Eslava — Software Developer · .NET / React / SQL',
     'meta.description':
       'Software developer in Toluca, Mexico. C#/.NET 8 Web APIs, React with TypeScript, SQL Server and Power BI. Projects, experience and CV in English and Spanish.',
-    'hero.availability': 'Open to work — CDMX / remote / relocation',
+    'hero.availability': 'Software Developer · Toluca, MX',
     'hero.name': 'Jonatan Eslava',
     'hero.tagline.pre': 'From REST APIs to',
     'hero.tagline.highlight': 'Power BI dashboards',
@@ -26,13 +26,13 @@ export const ui = {
       " in Daimler Truck México's Digitalization area, on a project for Our People Team (HR), building React and .NET 8 applications — and the ",
     'about.bio.italic2': 'dashboards',
     'about.bio.post':
-      ' that make sense of what those systems produce. Today I implement credit-application flows on a low-code platform for financial-sector clients.',
+      ' that make sense of what those systems produce. Today I work with .NET as a Programmer Analyst Trainee at Cognizant.',
     'about.quote':
       'I enjoy the full stretch between capturing a data point and turning it into something someone can act on.',
     'about.details.location': 'Location',
     'about.details.locationValue': 'Toluca, MX',
-    'about.details.availability': 'Availability',
-    'about.details.availabilityValue': 'CDMX / remote / relocation',
+    'about.details.role': 'Current role',
+    'about.details.roleValue': 'Programmer Analyst Trainee',
     'about.details.focus': 'Focus',
     'about.details.focusValue': 'Full Stack + Mobile + BI',
     'about.details.graduation': 'Graduated',
@@ -96,10 +96,15 @@ export const ui = {
     'experience.period.2025': '2025',
     'experience.period.2020-2026': '2020 — 2026',
     'experience.period.2026-present': '2026 — Present',
+    'experience.period.2026': '2026',
+
+    'experience.cognizant.title': 'Programmer Analyst Trainee — Cognizant',
+    'experience.cognizant.detail':
+      'Software Engineering Group, Application Managed Services. .NET developer in training on a client project.',
 
     'experience.kosmos.title': 'Technical Account Manager — Kosmos',
     'experience.kosmos.detail':
-      'Implementing credit-application flows on a node-based low-code platform for financial-sector clients: business logic in JavaScript, new statuses, roles and role-based permissions, and documentation of complex flows so the team can reproduce them.',
+      'Implemented credit-application flows on a node-based low-code platform for financial-sector clients: business logic in JavaScript, new statuses, roles and role-based permissions, and documentation of complex flows so the team could reproduce them.',
 
     'experience.daimler.title': 'Intern Project — Daimler Truck México',
     'experience.daimler.detail':
@@ -115,7 +120,7 @@ export const ui = {
 
     'contact.label': 'Contact',
     'contact.intro':
-      "I'm currently open to full-time roles and freelance work — feel free to reach out.",
+      'Want to talk about something on this site, or just connect? Feel free to reach out.',
     'contact.emailLabel': 'Email',
     'contact.copyEmail': 'Copy',
     'contact.copied': 'Copied',
@@ -129,8 +134,7 @@ export const ui = {
       'Jonatan Eslava — Desarrollador de Software · .NET / React / SQL',
     'meta.description':
       'Desarrollador de software en Toluca, México. Web APIs en C#/.NET 8, React con TypeScript, SQL Server y Power BI. Proyectos, experiencia y CV en español e inglés.',
-    'hero.availability':
-      'Disponible para trabajar — CDMX / remoto / reubicación',
+    'hero.availability': 'Desarrollador de software · Toluca, MX',
     'hero.name': 'Jonatan Eslava',
     'hero.tagline.pre': 'De APIs REST a',
     'hero.tagline.highlight': 'dashboards en Power BI',
@@ -145,13 +149,13 @@ export const ui = {
       ' en el área de Digitalización de Daimler Truck México, en un proyecto para Our People Team (RR. HH.), construyendo aplicaciones en React y .NET 8 — y los ',
     'about.bio.italic2': 'dashboards',
     'about.bio.post':
-      ' que le dan sentido a lo que esos sistemas producen. Hoy implemento flujos de solicitud de crédito en una plataforma low-code para clientes del sector financiero.',
+      ' que le dan sentido a lo que esos sistemas producen. Hoy trabajo con .NET como Programmer Analyst Trainee en Cognizant.',
     'about.quote':
       'Disfruto el tramo completo entre capturar un dato y convertirlo en algo que alguien pueda usar para decidir.',
     'about.details.location': 'Ubicación',
     'about.details.locationValue': 'Toluca, MX',
-    'about.details.availability': 'Disponibilidad',
-    'about.details.availabilityValue': 'CDMX / remoto / reubicación',
+    'about.details.role': 'Puesto actual',
+    'about.details.roleValue': 'Programmer Analyst Trainee',
     'about.details.focus': 'Enfoque',
     'about.details.focusValue': 'Full Stack + Mobile + BI',
     'about.details.graduation': 'Egreso',
@@ -215,6 +219,11 @@ export const ui = {
     'experience.period.2025': '2025',
     'experience.period.2020-2026': '2020 — 2026',
     'experience.period.2026-present': '2026 — Actual',
+    'experience.period.2026': '2026',
+
+    'experience.cognizant.title': 'Programmer Analyst Trainee — Cognizant',
+    'experience.cognizant.detail':
+      'Software Engineering Group, Application Managed Services. Desarrollador .NET en formación en un proyecto para un cliente.',
 
     'experience.kosmos.title': 'Technical Account Manager — Kosmos',
     'experience.kosmos.detail':
@@ -236,7 +245,7 @@ export const ui = {
 
     'contact.label': 'Contacto',
     'contact.intro':
-      'Actualmente estoy abierto a roles de tiempo completo y trabajo freelance — no dudes en escribirme.',
+      '¿Quieres platicar sobre algo de este sitio o simplemente conectar? No dudes en escribirme.',
     'contact.emailLabel': 'Correo',
     'contact.copyEmail': 'Copiar',
     'contact.copied': 'Copiado',
