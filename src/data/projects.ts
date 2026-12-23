@@ -11,6 +11,8 @@ export interface Project {
     | 'financial-help'
     | 'attrition';
   featured: boolean;
+  // Hidden projects keep their data and translations but are not rendered
+  hidden?: boolean;
   category: 'work' | 'hackathon' | 'personal';
   icons: string[];
   github?: string;
@@ -34,6 +36,7 @@ export const projects: Project[] = [
   {
     key: 'homeserver',
     featured: false,
+    hidden: true,
     category: 'personal',
     icons: ['rust', 'linux'],
     journal: 'https://technical-journal.onrender.com/projects/home-server',
@@ -83,6 +86,7 @@ export const projects: Project[] = [
   {
     key: 'financial-help',
     featured: false,
+    hidden: true,
     category: 'personal',
     icons: ['kotlin', 'jetpackcompose', 'firebase'],
     journal: 'https://technical-journal.onrender.com/series/financial-help',
@@ -90,6 +94,7 @@ export const projects: Project[] = [
   {
     key: 'attrition',
     featured: false,
+    hidden: true,
     category: 'personal',
     icons: ['python', 'pandas', 'jupyter'],
     journal:
